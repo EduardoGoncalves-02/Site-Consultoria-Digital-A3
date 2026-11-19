@@ -2,22 +2,23 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1A0B33">
 <title>elha, aconselha — Diagnóstico 360º de Maturidade Digital</title>
 <meta name="description" content="Diagnóstico 360º de Maturidade Digital (ERP, CRM, Nuvem e IA) com Laudo Técnico de Boas Práticas. Equipe 03 (Do Balaco Baco).">
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>
   tailwind.config = {
     theme: {
       extend: {
-        fontFamily: { display: ['Sora', 'sans-serif'], body: ['Manrope', 'sans-serif'] },
+        fontFamily: { display: ['Anton', 'sans-serif'], body: ['Rubik', 'sans-serif'] },
         colors: {
-          ink: '#0B1B2B', navy: '#0F2A44', teal: '#0EA5A4', tealsoft: '#CCFBF1',
-          amber: '#F59E0B', paper: '#F6F8FA'
+          ink: '#0D0618', navy: '#2A0F45', teal: '#FF3E9A', tealsoft: '#FFD6EA',
+          amber: '#FF8A3D', paper: '#140A1F'
         }
       }
     }
@@ -41,7 +42,78 @@
   .fade-in { animation: fade .5s ease-out; }
   @keyframes fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
   .bar-fill { transition: width 1s ease-out; }
+
+  /* ===== TEMA GTA VI · VICE CITY (mobile-first) ===== */
+  :root{--bg:#140A1F;--card:#1E1030;--card2:#26143D;--line:rgba(255,255,255,.1);--txt:#F5E9FF;--mut:#B9A6D1;
+    --pink:#FF3E9A;--orange:#FF8A3D;--sun:#FFB627;--cyan:#2EE6D6;--purple:#7B2FF7;
+    --grad:linear-gradient(90deg,var(--sun),var(--orange) 35%,var(--pink) 70%,var(--purple));}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:'Rubik',sans-serif!important;background:var(--bg)!important;color:var(--txt)!important;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:'Bebas Neue','Anton',sans-serif!important;letter-spacing:.03em;font-weight:400!important}
+  h2{font-size:clamp(1.9rem,6vw,2.75rem)!important;line-height:1}
+  h3{font-size:clamp(1.35rem,4.5vw,1.6rem)!important}
+  h4{font-size:1.35rem!important}
+  .font-display{font-family:'Anton',sans-serif!important}
+  .hero-bg{background:
+      radial-gradient(ellipse 80% 55% at 50% 105%,rgba(255,182,39,.55),transparent 60%),
+      linear-gradient(180deg,#1A0B33 0%,#4A1466 35%,#B8236F 68%,#FF6A3D 92%,#FFB627 100%)!important;
+    border-bottom:3px solid var(--pink);box-shadow:0 10px 40px -10px rgba(255,62,154,.6)}
+  .hero-bg::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;pointer-events:none;
+    background:repeating-linear-gradient(180deg,transparent 0 10px,rgba(26,11,51,.55) 10px 13px);
+    -webkit-mask:linear-gradient(transparent,#000);mask:linear-gradient(transparent,#000)}
+  .grid-lines{background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:32px 32px;
+    -webkit-mask:linear-gradient(#000,transparent 70%);mask:linear-gradient(#000,transparent 70%)}
+  .neon-title{background:linear-gradient(180deg,#FFF 0%,#FFE3F1 45%,#FFD27A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 0 18px rgba(255,62,154,.65)) drop-shadow(3px 3px 0 rgba(26,11,51,.7));word-break:break-word}
+  header .text-slate-300{color:#FFE9F4!important}
+  header .bg-white\/10{background:rgba(26,11,51,.45)!important;backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25)}
+  .bg-white{background:linear-gradient(160deg,var(--card2),var(--card))!important;color:var(--txt)}
+  .rounded-2xl{border-radius:1rem!important}
+  .border-slate-200,.border-slate-100{border-color:var(--line)!important}
+  .shadow-sm{box-shadow:0 8px 30px -12px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.05)!important}
+  .text-slate-800,.text-slate-700{color:var(--txt)!important}
+  .text-slate-600,.text-slate-500,.text-slate-400{color:var(--mut)!important}
+  .bg-slate-100{background:rgba(255,255,255,.08)!important}
+  input[type=text],input[type=number],select{background:#120820!important;color:var(--txt)!important;border:1px solid rgba(255,255,255,.18)!important;
+    font-size:16px!important;min-height:48px;border-radius:.6rem!important;-webkit-appearance:none;appearance:none}
+  select{background-image:linear-gradient(45deg,transparent 50%,var(--pink) 50%),linear-gradient(135deg,var(--pink) 50%,transparent 50%)!important;
+    background-position:calc(100% - 18px) 50%,calc(100% - 12px) 50%!important;background-size:6px 6px!important;background-repeat:no-repeat!important;padding-right:2.25rem!important}
+  select option{background:#1E1030;color:var(--txt)}
+  input::placeholder{color:#7E6A99}
+  select:focus,input:focus{outline:none;box-shadow:0 0 0 3px rgba(255,62,154,.35),0 0 18px rgba(255,62,154,.35)!important;border-color:var(--pink)!important}
+  input[type=checkbox]{accent-color:var(--pink);min-width:22px;height:22px}
+  .q-missing{border-color:#FF4D6D!important;background:#2A0B1A!important;box-shadow:0 0 0 2px rgba(255,77,109,.4)!important}
+  button{min-height:48px;text-transform:uppercase;letter-spacing:.06em;font-weight:700!important;transition:transform .15s,box-shadow .2s,filter .2s!important}
+  button:active{transform:scale(.97)}
+  button[type=submit]{background:var(--grad)!important;color:#1A0B33!important;box-shadow:0 8px 28px -6px rgba(255,62,154,.7)!important;border:0}
+  button[type=submit]:hover{filter:brightness(1.1);box-shadow:0 10px 36px -4px rgba(255,62,154,.9)!important}
+  #btnDemo{border-color:var(--cyan)!important;color:var(--cyan)!important;background:rgba(46,230,214,.06)}
+  #btnDemo:hover{background:var(--cyan)!important;color:#1A0B33!important;box-shadow:0 0 24px rgba(46,230,214,.6)}
+  #btnLimpar{background:transparent!important;color:var(--txt)!important;border-color:rgba(255,255,255,.25)!important}
+  #btnLimpar:hover{background:rgba(255,255,255,.08)!important}
+  #btnPrint{background:var(--pink)!important;color:#FFF!important;box-shadow:0 0 24px rgba(255,62,154,.5)!important}
+  #aviso{background:#2A0B1A!important;border-color:#FF4D6D!important;color:#FFC2CF!important}
+  .bg-navy{background:linear-gradient(135deg,#2A0F45,#5A1660 60%,#B8236F)!important}
+  .bg-navy.text-white.p-6{border:1px solid rgba(255,62,154,.4)}
+  .bg-red-100{background:rgba(255,77,109,.15)!important}.text-red-700,.text-red-800{color:#FF8FA3!important}.border-red-300{border-color:rgba(255,77,109,.5)!important}
+  .bg-amber-100{background:rgba(255,182,39,.15)!important}.text-amber-700,.text-amber-800{color:#FFC861!important}.border-amber-300{border-color:rgba(255,182,39,.5)!important}
+  .bg-emerald-100{background:rgba(46,230,214,.14)!important}.text-emerald-700,.text-emerald-800{color:#5FF3E6!important}.border-emerald-300{border-color:rgba(46,230,214,.5)!important}
+  .bg-sky-100{background:rgba(79,195,255,.14)!important}.text-sky-800{color:#8AD6FF!important}.border-sky-300{border-color:rgba(79,195,255,.5)!important}
+  #notaGeral{text-shadow:0 0 30px currentColor}
+  .bar-fill{box-shadow:0 0 12px currentColor}
+  footer{background:#0D0618!important;border-top:3px solid transparent;border-image:var(--grad) 1;padding-bottom:env(safe-area-inset-bottom)}
+  footer .text-slate-300{color:var(--mut)!important}
+  /* Mobile first: botões em largura total no celular */
+  #formulario>div:first-child>button,#formDiag>div:last-child>button,#resultados>div:first-child>button{width:100%;justify-content:center}
+  @media (min-width:640px){
+    #formulario>div:first-child>button,#formDiag>div:last-child>button,#resultados>div:first-child>button{width:auto}
+  }
+  @media (hover:hover){.bg-white:hover{border-color:rgba(255,62,154,.35)!important}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
   @media print {
+    body,.bg-white{background:#fff!important;color:#111!important}
+    .text-slate-600,.text-slate-500{color:#444!important}
+    .neon-title{color:#fff!important;-webkit-text-fill-color:#fff;filter:none}
     .no-print { display: none !important; }
     body { background: #fff !important; }
     .hero-bg { background: #0F2A44 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -58,10 +130,10 @@
 <!-- CABEÇALHO -->
 <header class="hero-bg text-white relative overflow-hidden">
   <div class="absolute inset-0 grid-lines"></div>
-  <div class="relative max-w-6xl mx-auto px-5 py-10 md:py-14">
+  <div class="relative max-w-6xl mx-auto px-4 sm:px-5 pt-[max(2.5rem,env(safe-area-inset-top))] pb-12 md:py-20">
     <div class="flex items-center justify-between gap-4 flex-wrap">
       <div class="flex items-center gap-3">
-        <div class="w-12 h-12 rounded-xl bg-teal/90 flex items-center justify-center shadow-lg">
+        <div class="w-12 h-12 rounded-xl bg-teal/90 shadow-[0_0_24px_rgba(255,62,154,.7)] flex items-center justify-center shadow-lg">
           <i data-lucide="radar" class="w-7 h-7 text-white"></i>
         </div>
         <div>
@@ -72,7 +144,7 @@
       <span class="text-xs px-3 py-1.5 rounded-full border border-white/20 bg-white/5">Equipe 03 · Do Balaco Baco</span>
     </div>
     <div class="mt-10 max-w-3xl">
-      <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Diagnóstico 360º de Maturidade Digital</h1>
+      <h1 class="text-4xl sm:text-5xl md:text-7xl font-display uppercase leading-[0.95] neon-title">Diagnóstico 360º de Maturidade Digital</h1>
       <p class="mt-3 text-lg text-slate-300">ERP, CRM, Nuvem e IA — avalie sua empresa em 4 pilares e receba um Laudo Técnico de Boas Práticas personalizado.</p>
       <div class="mt-6 flex flex-wrap gap-2 text-sm">
         <span class="px-3 py-1 rounded-full bg-white/10 flex items-center gap-1.5"><i data-lucide="cloud" class="w-4 h-4"></i>Infraestrutura e Nuvem</span>
@@ -84,7 +156,7 @@
   </div>
 </header>
 
-<main class="max-w-6xl mx-auto px-5 py-10">
+<main class="max-w-6xl mx-auto px-4 sm:px-5 py-8 sm:py-10">
 
   <!-- FORMULÁRIO -->
   <section id="formulario" class="no-print">
@@ -171,13 +243,13 @@
     <div class="grid lg:grid-cols-3 gap-6">
       <div class="card-print bg-white rounded-2xl shadow-sm border border-slate-200 p-6 flex flex-col items-center justify-center text-center">
         <p class="text-sm font-semibold text-slate-500 uppercase tracking-wide">Índice de Maturidade Digital</p>
-        <p class="font-display text-7xl font-extrabold mt-3" id="notaGeral">0%</p>
+        <p class="font-display text-6xl sm:text-7xl font-extrabold mt-3" id="notaGeral">0%</p>
         <span id="selo" class="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-full font-bold text-sm"></span>
         <p class="text-sm text-slate-600 mt-4" id="seloDesc"></p>
       </div>
       <div class="card-print lg:col-span-2 bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
         <p class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-2">Radar dos 4 Pilares</p>
-        <div class="relative h-80"><canvas id="radar"></canvas></div>
+        <div class="relative h-72 sm:h-80"><canvas id="radar"></canvas></div>
       </div>
     </div>
 
@@ -218,10 +290,10 @@
   'use strict';
 
   const PILARES = [
-    { id: 'nuvem', nome: 'Infraestrutura e Nuvem', icone: 'cloud', cor: '#0EA5A4' },
-    { id: 'sistemas', nome: 'Sistemas Empresariais e Dados', icone: 'database', cor: '#3B82F6' },
-    { id: 'ia', nome: 'IA Generativa e Automação', icone: 'sparkles', cor: '#F59E0B' },
-    { id: 'governanca', nome: 'Governança, Ética e Segurança', icone: 'shield-check', cor: '#8B5CF6' }
+    { id: 'nuvem', nome: 'Infraestrutura e Nuvem', icone: 'cloud', cor: '#FF3E9A' },
+    { id: 'sistemas', nome: 'Sistemas Empresariais e Dados', icone: 'database', cor: '#2EE6D6' },
+    { id: 'ia', nome: 'IA Generativa e Automação', icone: 'sparkles', cor: '#FFB627' },
+    { id: 'governanca', nome: 'Governança, Ética e Segurança', icone: 'shield-check', cor: '#A66BFF' }
   ];
 
   const PERGUNTAS = [
@@ -279,13 +351,13 @@
     respostas: { q1: 1, q2: 2, q3: 1, q4: 1, q5: 1, q6: 1, q7: 2, q8: 1 } };
 
   const CLASSES = [
-    { min: 85, nome: 'Líder Digital', icone: 'trophy', cls: 'bg-emerald-100 text-emerald-800 border border-emerald-300', cor: '#059669',
+    { min: 85, nome: 'Líder Digital', icone: 'trophy', cls: 'bg-emerald-100 text-emerald-800 border border-emerald-300', cor: '#2EE6D6',
       desc: 'Operação digital madura e integrada. Foco em inovação contínua e otimização.' },
-    { min: 60, nome: 'Conectada', icone: 'link', cls: 'bg-sky-100 text-sky-800 border border-sky-300', cor: '#0284C7',
+    { min: 60, nome: 'Conectada', icone: 'link', cls: 'bg-sky-100 text-sky-800 border border-sky-300', cor: '#4FC3FF',
       desc: 'Boa base tecnológica. O desafio é escalar integração, automação e governança.' },
-    { min: 30, nome: 'Em Transição', icone: 'trending-up', cls: 'bg-amber-100 text-amber-800 border border-amber-300', cor: '#D97706',
+    { min: 30, nome: 'Em Transição', icone: 'trending-up', cls: 'bg-amber-100 text-amber-800 border border-amber-300', cor: '#FFB627',
       desc: 'Iniciativas existem, mas ainda isoladas. É hora de estruturar e integrar.' },
-    { min: 0, nome: 'Iniciante', icone: 'sprout', cls: 'bg-red-100 text-red-800 border border-red-300', cor: '#DC2626',
+    { min: 0, nome: 'Iniciante', icone: 'sprout', cls: 'bg-red-100 text-red-800 border border-red-300', cor: '#FF4D6D',
       desc: 'Processos majoritariamente manuais e alto risco operacional. Priorize o básico.' }
   ];
 
@@ -470,18 +542,18 @@
         labels: r.pilares.map(p => p.nome),
         datasets: [{
           label: nome, data: r.pilares.map(p => p.nota),
-          backgroundColor: 'rgba(14,165,164,0.2)', borderColor: '#0EA5A4', borderWidth: 2,
+          backgroundColor: 'rgba(255,62,154,0.25)', borderColor: '#FF3E9A', borderWidth: 2,
           pointBackgroundColor: r.pilares.map(p => p.cor), pointRadius: 5
         }, {
           label: 'Meta (Líder Digital)', data: [85, 85, 85, 85],
-          backgroundColor: 'transparent', borderColor: '#94A3B8', borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0
+          backgroundColor: 'transparent', borderColor: '#2EE6D6', borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0
         }]
       },
       options: {
         responsive: true, maintainAspectRatio: false, animation: { duration: 800 },
-        scales: { r: { min: 0, max: 100, ticks: { stepSize: 25, backdropColor: 'transparent', font: { size: 10 } },
-          pointLabels: { font: { family: 'Manrope', size: 12, weight: '600' } } } },
-        plugins: { legend: { position: 'bottom' } }
+        scales: { r: { min: 0, max: 100, ticks: { stepSize: 25, backdropColor: 'transparent', color: '#B9A6D1', font: { size: 10 } }, grid: { color: 'rgba(255,255,255,.12)' }, angleLines: { color: 'rgba(255,255,255,.15)' },
+          pointLabels: { color: '#F5E9FF', font: { family: 'Rubik', size: window.innerWidth < 640 ? 10 : 12, weight: '600' } } } },
+        plugins: { legend: { position: 'bottom', labels: { color: '#F5E9FF', font: { family: 'Rubik' } } } }
       }
     });
 
