@@ -4,11 +4,23 @@
 
 > **Diagnóstico 360º de Maturidade Digital (ERP, CRM, Nuvem e IA)**, desenvolvido como apoio estratégico ao Plano de Modernização e Transformação Digital da **VarejoAtivo** (Avaliação A3).
 
-👥 Especialistas Responsáveis (Autores)
-Eduardo Daniel Gonçalves Pereira
-Unidade Curricular: Exploração Digital e Fundamentos Tecnológicos (Objetos de Conhecimento 05 e 06)
-Docentes: Clarissa Carneiro Mussi e Rodrigo Brandelero
-🎯 1. O Problema Empresarial e Objetivo do Aplicativo
+---
+
+## 👥 Especialistas Responsáveis (Equipe 03)
+
+* **Andriele de Oliveira Antunes**
+* **Douglas de Almeida Ruver**
+* **Eduardo Daniel Gonçalves Pereira**
+* **Gustavo Leão da Silva**
+* **João Henrique Marchetto Vieira**
+
+**Informações Acadêmicas:**
+* **Unidade Curricular:** Exploração Digital e Fundamentos Tecnológicos (Objetos de Conhecimento 05 e 06)
+* **Docentes:** Clarissa Carneiro Mussi e Rodrigo Brandelero
+
+---
+
+## 🎯 1. O Problema Empresarial e Objetivo do Aplicativo
 
 Muitas organizações de médio porte, a exemplo da **VarejoAtivo** (rede com 12 lojas físicas, operação de e-commerce e cerca de 220 colaboradores), reconhecem a urgência da modernização tecnológica, mas enfrentam gargalos operacionais críticos:
 
