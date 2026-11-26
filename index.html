@@ -2,9 +2,10 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1A0B33">
 <title>Elha, aconselha — Diagnóstico 360º de Maturidade Digital</title>
-<meta name="description" content="Diagnóstico 360º de Maturidade Digital (ERP, CRM, Nuvem e IA) com Laudo Técnico de Boas Práticas. Equipe 03 (Do Balaco Baco).">
+<meta name="description" content="Diagnóstico 360º de Maturidade Digital (ERP, CRM, Nuvem e IA) com Laudo Técnico de Boas Práticas.">
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
@@ -63,7 +64,11 @@
   .grid-lines{background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:32px 32px;
     -webkit-mask:linear-gradient(#000,transparent 70%);mask:linear-gradient(#000,transparent 70%)}
   .neon-title{background:linear-gradient(180deg,#FFF 0%,#FFE3F1 45%,#FFD27A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
-    filter:drop-shadow(0 0 18px rgba(255,62,154,.65)) drop-shadow(3px 3px 0 rgba(26,11,51,.7));word-break:break-word}
+    filter:drop-shadow(0 0 18px rgba(255,62,154,.65)) drop-shadow(3px 3px 0 rgba(26,11,51,.7));word-break:normal;overflow-wrap:break-word;hyphens:none}
+  .hero-title{font-size:clamp(2.1rem,8.5vw,4.75rem)!important;line-height:1.12!important;padding:.08em .12em .12em 0;overflow:visible}
+  #consultores{scroll-margin-top:1rem}
+  .lk-card{display:flex;align-items:center;gap:.75rem;padding:1rem;border-radius:.9rem;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);min-height:64px;transition:.2s}
+  a.lk-card:hover{border-color:var(--pink);box-shadow:0 0 18px rgba(255,62,154,.4)}
   header .text-slate-300{color:#FFE9F4!important}
   header .bg-white\/10{background:rgba(26,11,51,.45)!important;backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25)}
   .bg-white{background:linear-gradient(160deg,var(--card2),var(--card))!important;color:var(--txt)}
@@ -136,14 +141,14 @@
           <i data-lucide="radar" class="w-7 h-7 text-white"></i>
         </div>
         <div>
-          <p class="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Elha, aconselha</p>
+          <p class="font-display text-2xl md:text-3xl font-extrabold tracking-normal">Elha, aconselha</p>
           <p class="text-xs uppercase tracking-[0.2em] text-teal-200/80">Consultoria de Estratégia Digital</p>
         </div>
       </div>
-      <span class="text-xs px-3 py-1.5 rounded-full border border-white/20 bg-white/5">Equipe 03 · Do Balaco Baco</span>
+      <a href="#consultores" class="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wide px-4 py-2.5 rounded-full border border-white/30 bg-white/10 hover:bg-white/20 transition min-h-[44px]"><i data-lucide="users" class="w-4 h-4"></i>Consultores</a>
     </div>
     <div class="mt-10 max-w-3xl">
-      <h1 class="text-4xl sm:text-5xl md:text-7xl font-display uppercase leading-[0.95] neon-title">Diagnóstico 360º de Maturidade Digital</h1>
+      <h1 class="font-display uppercase neon-title hero-title">Diagnóstico 360º de Maturidade Digital</h1>
       <p class="mt-3 text-lg text-slate-300">ERP, CRM, Nuvem e IA — avalie sua empresa em 4 pilares e receba um Laudo Técnico de Boas Práticas personalizado.</p>
       <div class="mt-6 flex flex-wrap gap-2 text-sm">
         <span class="px-3 py-1 rounded-full bg-white/10 flex items-center gap-1.5"><i data-lucide="cloud" class="w-4 h-4"></i>Infraestrutura e Nuvem</span>
@@ -279,8 +284,12 @@
       <i data-lucide="lock" class="w-5 h-5 text-teal shrink-0 mt-0.5"></i>
       <p class="text-sm"><b class="text-white">Privacy by Design (LGPD):</b> Todos os dados são processados localmente no seu navegador, sem armazenamento em servidores externos.</p>
     </div>
-    <p class="text-sm leading-relaxed"><b class="text-white">Equipe 03 (Do Balaco Baco):</b> Andriele de Oliveira Antunes, Douglas de Almeida Ruver, Eduardo Daniel Gonçalves Pereira, Gustavo Leão da Silva e João Henrique Marchetto Vieira — Exploração Digital e Fundamentos Tecnológicos</p>
-    <p class="text-xs text-slate-500">Elha, aconselha · Diagnóstico 360º de Maturidade Digital</p>
+    <section id="consultores" class="pt-4">
+      <h2 class="text-white mb-4">Consultores</h2>
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <a class="lk-card" href="https://www.linkedin.com/in/eduardo-daniel-goncalves-pereira/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="w-6 h-6 shrink-0 text-teal" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span><b class="text-white block">Eduardo Daniel Gonçalves Pereira</b><span class="text-xs text-slate-400">Ver perfil no LinkedIn</span></span></a><a class="lk-card" href="https://www.linkedin.com/in/douglasdealmeidaruver/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="w-6 h-6 shrink-0 text-teal" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span><b class="text-white block">Douglas de Almeida Ruver</b><span class="text-xs text-slate-400">Ver perfil no LinkedIn</span></span></a><a class="lk-card" href="https://www.linkedin.com/in/jo%C3%A3o-henrique-marchetto-vieira/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="w-6 h-6 shrink-0 text-teal" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span><b class="text-white block">João Henrique Marchetto Vieira</b><span class="text-xs text-slate-400">Ver perfil no LinkedIn</span></span></a><div class="lk-card opacity-60"><svg viewBox="0 0 24 24" class="w-6 h-6 shrink-0 " fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span><b class="text-white block">Andriele de Oliveira Antunes</b><span class="text-xs text-slate-400">Perfil em breve</span></span></div><div class="lk-card opacity-60"><svg viewBox="0 0 24 24" class="w-6 h-6 shrink-0 " fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span><b class="text-white block">Gustavo Leão da Silva</b><span class="text-xs text-slate-400">Perfil em breve</span></span></div>
+      </div>
+    </section>    <p class="text-xs text-slate-500">Elha, aconselha · Diagnóstico 360º de Maturidade Digital</p>
   </div>
 </footer>
 
