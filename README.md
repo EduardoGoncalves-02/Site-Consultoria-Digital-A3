@@ -1,6 +1,6 @@
 # 🚀 Elha, aconselha — Consultoria em Transformação Digital
 
-[![Acessar Aplicação](https://img.shields.io/badge/GitHub%20Pages-Acessar%20Aplicativo%20Online-2ea44f?style=for-the-badge&logo=github)](https://eduardogoncalves-02.github.io/Site-Consultoria-Digital-A3/)
+*Acesse o Aplicativo Online (GitHub Pages):* [Clique aqui para abrir o App](https://eduardogoncalves-02.github.io/Site-Consultoria-Digital-A3/)
 
 > **Diagnóstico 360º de Maturidade Digital (ERP, CRM, Nuvem e IA)**, desenvolvido como apoio estratégico ao Plano de Modernização e Transformação Digital da **VarejoAtivo** (Avaliação A3).
 
